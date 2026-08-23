@@ -138,10 +138,6 @@ Questa cartella è inserita nel .gitignore e non verrà caricata su GitHub.
   </tr>
 </table>
 
-## Materiale escluso da GitHub
-
-I file personali, temporanei, dipendenze installate e artefatti generati vengono conservati nella cartella Codex_Work/, esclusa da Git tramite .gitignore.
-
 ## 📄 Licenza
 
 Questo progetto è distribuito sotto licenza **GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007**.  
