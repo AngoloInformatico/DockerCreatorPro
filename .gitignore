@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies
+node_modules
+dist
+dist-ssr
+dist_exe
+build_exe
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary compiler artifacts
+*.spec
+launcher_runtime.py
+
+# =============================================================================
+# WORK IN PROGRESS & PERSONAL FILES (NEVER UPLOAD TO GITHUB)
+# =============================================================================
+Work_Progress/
+Work_Progress/*
+Work_Progress/**/*
+
+# Materiale locale/generato non pubblicabile su GitHub
+Codex_Work/
+Codex_Work/**/*

@@ -1,0 +1,6 @@
+{
+  "name": "DockerCreatorPro",
+  "description": "Automazione completa per la creazione, esportazione .tar e distribuzione di container Docker su ZimaOS e altri sistemi.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

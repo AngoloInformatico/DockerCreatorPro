@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #04060c;
+    color: #e2e8f0;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Custom sleek dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #04060c;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #151d2f;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #253350;
+  }
+}
+
+/* ==========================================================================
+   CINEMATIC VISUAL FX & SCI-FI TELEMETRY STYLING
+   ========================================================================== */
+
+/* Cinematic Anamorphic Grid Pattern */
+.cinematic-grid {
+  background-size: 36px 36px;
+  background-image: 
+    linear-gradient(to right, rgba(99, 102, 241, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+}
+
+.cinematic-grid-dots {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(99, 102, 241, 0.12) 1px, transparent 1px);
+}
+
+/* Cinematic Atmospheric Glows & Shadows */
+.cinematic-glow {
+  box-shadow: 
+    0 0 50px -10px rgba(99, 102, 241, 0.25), 
+    0 0 25px -5px rgba(6, 182, 212, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.cinematic-glow-rose {
+  box-shadow: 
+    0 0 50px -10px rgba(225, 29, 72, 0.25), 
+    0 0 25px -5px rgba(249, 115, 22, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Anamorphic Flare Top Edge Rim */
+.cinematic-rim-light {
+  position: relative;
+}
+.cinematic-rim-light::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 5%;
+  right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(6, 182, 212, 0.8), rgba(99, 102, 241, 0.9), rgba(6, 182, 212, 0.8), transparent);
+  pointer-events: none;
+  z-index: 20;
+}
+
+.cinematic-rim-light-rose::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 5%;
+  right: 5%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(244, 63, 94, 0.8), rgba(249, 115, 22, 0.9), rgba(244, 63, 94, 0.8), transparent);
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* Sci-Fi HUD Corner Brackets */
+.hud-corner {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  pointer-events: none;
+  z-index: 25;
+  transition: all 0.3s ease;
+}
+.hud-corner-tl {
+  top: 6px;
+  left: 6px;
+  border-top: 1.5px solid rgba(6, 182, 212, 0.7);
+  border-left: 1.5px solid rgba(6, 182, 212, 0.7);
+}
+.hud-corner-tr {
+  top: 6px;
+  right: 6px;
+  border-top: 1.5px solid rgba(6, 182, 212, 0.7);
+  border-right: 1.5px solid rgba(6, 182, 212, 0.7);
+}
+.hud-corner-bl {
+  bottom: 6px;
+  left: 6px;
+  border-bottom: 1.5px solid rgba(6, 182, 212, 0.7);
+  border-left: 1.5px solid rgba(6, 182, 212, 0.7);
+}
+.hud-corner-br {
+  bottom: 6px;
+  right: 6px;
+  border-bottom: 1.5px solid rgba(6, 182, 212, 0.7);
+  border-right: 1.5px solid rgba(6, 182, 212, 0.7);
+}
+
+.hud-corner-rose-tl {
+  top: 6px;
+  left: 6px;
+  border-top: 1.5px solid rgba(244, 63, 94, 0.7);
+  border-left: 1.5px solid rgba(244, 63, 94, 0.7);
+}
+.hud-corner-rose-tr {
+  top: 6px;
+  right: 6px;
+  border-top: 1.5px solid rgba(244, 63, 94, 0.7);
+  border-right: 1.5px solid rgba(244, 63, 94, 0.7);
+}
+.hud-corner-rose-bl {
+  bottom: 6px;
+  left: 6px;
+  border-bottom: 1.5px solid rgba(244, 63, 94, 0.7);
+  border-left: 1.5px solid rgba(244, 63, 94, 0.7);
+}
+.hud-corner-rose-br {
+  bottom: 6px;
+  right: 6px;
+  border-bottom: 1.5px solid rgba(244, 63, 94, 0.7);
+  border-right: 1.5px solid rgba(244, 63, 94, 0.7);
+}
+
+/* Animations */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.25; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(1.08); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+@keyframes float-light {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-float {
+  animation: float-light 5s ease-in-out infinite;
+}
